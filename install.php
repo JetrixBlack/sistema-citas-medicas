@@ -1,12 +1,12 @@
 <?php
 /**
- * MedSync - Instalador de Base de Datos
+ * Sistema de Citas Médicas - Instalador de Base de Datos
  * Ejecuta este script para crear las tablas y datos semilla desde cero.
  */
 
 require_once 'config/Database.php';
 
-echo "Iniciando instalación de MedSync...\n";
+echo "Iniciando instalación de Sistema de Citas Médicas...\n";
 echo "====================================\n";
 
 try {

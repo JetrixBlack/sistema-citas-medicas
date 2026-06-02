@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MedSync - Recuperar Contraseña</title>
+    <title>Sistema de Citas Médicas - Recuperar Contraseña</title>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/style.css?v=1.2">
     <script>
@@ -161,7 +161,7 @@
 <body class="auth-wrapper">
     <div class="auth-card glass-card" style="max-width: 440px; width: 100%;">
         <div class="auth-header-logo-container">
-            <h1 class="logo-gradient" style="font-size: 2rem; margin-bottom: 0.15rem; font-weight: 600; line-height: 1.1;">MedSync</h1>
+            <h1 class="logo-gradient" style="font-size: 2rem; margin-bottom: 0.15rem; font-weight: 600; line-height: 1.1;">Sistema de Citas Médicas</h1>
             <p style="color: rgba(208, 196, 223, 0.85); font-size: 0.85rem; margin: 0;">Recuperación de Contraseña</p>
         </div>
 

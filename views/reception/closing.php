@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MedSync - Cierre de Ciclo</title>
+    <title>Sistema de Citas Médicas - Cierre de Ciclo</title>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/style.css?v=1.2">
     <script>
@@ -29,7 +29,7 @@
                 <div class="glass-card" style="background: white; color: #1e293b; padding: 2rem; border-radius: 4px; box-shadow: 0 10px 25px rgba(0,0,0,0.5);">
                     <div style="display: flex; justify-content: space-between; border-bottom: 2px solid #e2e8f0; padding-bottom: 1rem; margin-bottom: 1.5rem;">
                         <div>
-                            <h2 style="color: var(--brand-color); font-size: 1.25rem;">MedSync Clinic</h2>
+                            <h2 style="color: var(--brand-color); font-size: 1.25rem;">Sistema de Citas Médicas Clinic</h2>
                             <p style="font-size: 0.75rem;">Centro de Especialidades Médicas</p>
                         </div>
                         <div style="text-align: right;">
@@ -52,7 +52,7 @@
 
                     <div style="display: flex; justify-content: space-between; align-items: flex-end;">
                         <div style="font-size: 0.65rem; color: #64748b;">
-                            * Documento generado digitalmente por MedSync.
+                            * Documento generado digitalmente por Sistema de Citas Médicas.
                         </div>
                         <div style="text-align: center; width: 150px; border-top: 1px solid #1e293b; font-size: 0.75rem; padding-top: 0.5rem;">
                             Firma Digital Médica

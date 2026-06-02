@@ -1,6 +1,6 @@
 <?php
 /**
- * MedSync - Activity Logger
+ * Sistema de Citas Médicas - Activity Logger
  * Registro de auditoría según Skill 17
  */
 

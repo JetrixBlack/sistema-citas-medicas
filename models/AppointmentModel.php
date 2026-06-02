@@ -1,6 +1,6 @@
 <?php
 /**
- * MedSync - Appointment Model
+ * Sistema de Citas Médicas - Appointment Model
  * Centraliza la lógica de base de datos para la gestión de citas.
  */
 

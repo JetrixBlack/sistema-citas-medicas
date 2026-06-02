@@ -1,6 +1,6 @@
 <?php
 /**
- * MedSync - Reusable Sidebar Fragment
+ * Sistema de Citas Médicas - Reusable Sidebar Fragment
  */
 $request = $_SERVER['REQUEST_URI'];
 $script_name = dirname($_SERVER['SCRIPT_NAME']);
@@ -8,11 +8,11 @@ $current_path = str_replace($script_name, '', $request);
 $current_path = parse_url($current_path, PHP_URL_PATH);
 $current_path = trim($current_path, '/');
 $user_role = Session::get('user_role');
-$full_name = Session::get('full_name') ?? 'Usuario MedSync';
+$full_name = Session::get('full_name') ?? 'Usuario Sistema de Citas Médicas';
 ?>
 <aside class="sidebar" id="main-sidebar">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
-        <h2 class="logo-gradient sidebar-title" style="margin: 0;">MedSync</h2>
+        <h2 class="logo-gradient sidebar-title" style="margin: 0;">Sistema de Citas Médicas</h2>
         <button id="sidebar-toggle" class="btn-primary" style="padding: 0.5rem; background: transparent; color: var(--text-muted); border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer; display: flex; align-items: center; justify-content: center;">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
         </button>

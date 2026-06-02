@@ -1,6 +1,6 @@
 <?php
 /**
- * MedSync - User Model
+ * Sistema de Citas Médicas - User Model
  */
 
 class UserModel {

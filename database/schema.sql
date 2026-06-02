@@ -1,4 +1,4 @@
--- MedSync - Database Schema (PostgreSQL)
+-- Sistema de Citas Médicas - Database Schema (PostgreSQL)
 -- Basado en "Skills Cerebro" V3.0 + Flujo Triage Avanzado
 
 -- 1. Limpieza Inicial y Extensiones

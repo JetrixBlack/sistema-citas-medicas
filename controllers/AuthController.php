@@ -1,6 +1,6 @@
 <?php
 /**
- * MedSync - Auth Controller
+ * Sistema de Citas Médicas - Auth Controller
  */
 
 class AuthController {

@@ -1,5 +1,5 @@
 /**
- * MedSync - Theme Switcher Helper (Logic only)
+ * Sistema de Citas Médicas - Theme Switcher Helper (Logic only)
  */
 
 document.addEventListener('DOMContentLoaded', () => {

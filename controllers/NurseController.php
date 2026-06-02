@@ -1,6 +1,6 @@
 <?php
 /**
- * MedSync - Nurse Controller (Triage Flow)
+ * Sistema de Citas Médicas - Nurse Controller (Triage Flow)
  */
 
 class NurseController {

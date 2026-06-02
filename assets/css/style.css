@@ -1,5 +1,5 @@
 /* 
- * MedSync - Design System (Dark Mode Premium & Glassmorphism)
+ * Sistema de Citas Médicas - Design System (Dark Mode Premium & Glassmorphism)
  * Basado en Skill 2: Arquitecto de Diseño de Sistemas
  */
 
@@ -13,7 +13,7 @@
     --auth-gradient: var(--bg-main); /* Fondo de acceso sólido y suave */
     
     /* Marca */
-    --brand-color: #8b5cf6; /* Púrpura principal de MedSync */
+    --brand-color: #8b5cf6; /* Púrpura principal de Sistema de Citas Médicas */
     --brand-hover: #7c3aed;
     --accent-emerald: #10b981;
     --accent-rose: #f43f5e;

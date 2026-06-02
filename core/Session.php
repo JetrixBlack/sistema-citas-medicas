@@ -1,6 +1,6 @@
 <?php
 /**
- * MedSync - Session Management
+ * Sistema de Citas Médicas - Session Management
  */
 
 class Session {

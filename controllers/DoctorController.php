@@ -1,6 +1,6 @@
 <?php
 /**
- * MedSync - Doctor Controller (Clinical Flow)
+ * Sistema de Citas Médicas - Doctor Controller (Clinical Flow)
  */
 
 class DoctorController {

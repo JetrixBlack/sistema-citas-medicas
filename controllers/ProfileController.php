@@ -1,6 +1,6 @@
 <?php
 /**
- * MedSync - Profile Controller
+ * Sistema de Citas Médicas - Profile Controller
  */
 
 class ProfileController {

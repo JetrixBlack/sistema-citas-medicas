@@ -1,6 +1,6 @@
 <?php
 /**
- * MedSync - Specialty Model (Modular)
+ * Sistema de Citas Médicas - Specialty Model (Modular)
  */
 
 class SpecialtyModel {

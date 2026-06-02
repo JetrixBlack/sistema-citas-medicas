@@ -1,4 +1,4 @@
-# MedSync - Sistema Clínico
+# Sistema de Citas Médicas - Sistema Clínico
 
 Este proyecto es un sistema de gestión clínica (Triaje, Consultas Médicas y Recepción).
 
@@ -9,9 +9,9 @@ Este proyecto es un sistema de gestión clínica (Triaje, Consultas Médicas y R
 ## Instalación
 
 1. **Base de Datos**: 
-   Crea una base de datos vacía en PostgreSQL llamada `medsync_db` usando pgAdmin o la terminal:
+   Crea una base de datos vacía en PostgreSQL llamada `sistema_citas_medicas_db` usando pgAdmin o la terminal:
    ```sql
-   CREATE DATABASE medsync_db;
+   CREATE DATABASE sistema_citas_medicas_db;
    ```
 
 2. **Configurar Credenciales**:

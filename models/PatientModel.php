@@ -1,6 +1,6 @@
 <?php
 /**
- * MedSync - Patient Model (Clinical Records)
+ * Sistema de Citas Médicas - Patient Model (Clinical Records)
  */
 
 class PatientModel {

@@ -1,13 +1,13 @@
 <?php
 /**
- * MedSync - Database Configuration (PostgreSQL)
+ * Sistema de Citas Médicas - Database Configuration (PostgreSQL)
  * Basado en estándares de "Skills Cerebro" (MVC Premium)
  */
 
 class Database {
     private $host = "localhost";
     private $port = "5432";
-    private $db_name = "medsync_db";
+    private $db_name = "sistema_citas_medicas_db";
     private $username = "postgres";
     private $password = ""; 
     public $conn;

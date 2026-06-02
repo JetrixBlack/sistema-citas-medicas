@@ -1,13 +1,13 @@
 <?php
 /**
- * MedSync - Router & Core Setup
+ * Sistema de Citas Médicas - Router & Core Setup
  */
 
 // Configuración de Sesión Segura (Hardening)
 ini_set('session.cookie_httponly', 1);
 ini_set('session.use_only_cookies', 1);
 ini_set('session.cookie_samesite', 'Lax');
-session_name('MEDSYNC_SESSID');
+session_name('SISTEMA_CITAS_MEDICAS_SESSID');
 
 session_start();
 

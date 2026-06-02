@@ -1,6 +1,6 @@
-# Guía de Pruebas de Aceptación de Usuario (UAT) - MedSync
+# Guía de Pruebas de Aceptación de Usuario (UAT) - Sistema de Citas Médicas
 
-Esta guía interactiva está diseñada para acompañarte a ti y a tu equipo durante el proceso de pruebas piloto de **MedSync**. Aquí encontrarás la ruta paso a paso para validar el flujo clínico, la experiencia de usuario y las capas de seguridad activa de la aplicación en un entorno realista.
+Esta guía interactiva está diseñada para acompañarte a ti y a tu equipo durante el proceso de pruebas piloto de **Sistema de Citas Médicas**. Aquí encontrarás la ruta paso a paso para validar el flujo clínico, la experiencia de usuario y las capas de seguridad activa de la aplicación en un entorno realista.
 
 ---
 
@@ -17,7 +17,7 @@ Todas las cuentas de prueba comparten la contraseña por defecto: `123456`.
 ---
 
 ## 📊 Datos de Ejemplo Pre-Cargados (Tu Ruta de Pruebas)
-Para que puedas ver y validar el funcionamiento de MedSync de inmediato sin tener que registrar todo desde cero, hemos pre-poblado la base de datos con un flujo de pacientes realistas en cada uno de los estados del ciclo clínico:
+Para que puedas ver y validar el funcionamiento de Sistema de Citas Médicas de inmediato sin tener que registrar todo desde cero, hemos pre-poblado la base de datos con un flujo de pacientes realistas en cada uno de los estados del ciclo clínico:
 
 ```mermaid
 graph TD
@@ -69,13 +69,13 @@ Puedes comprobar de primera mano las capas de protección que cuidan los datos m
 | Escenario de Validación | Qué Hacer | Resultado Esperado |
 |-------------------------|-----------|--------------------|
 | **Protección contra Fuerza Bruta** | Intenta iniciar sesión con claves incorrectas 5 veces seguidas. | El sistema bloqueará la cuenta por 15 minutos para evitar accesos no autorizados. |
-| **Seguridad de Sesiones** | Inicia sesión y observa las cookies en las herramientas de desarrollador (`F12`). | La cookie de sesión tiene un nombre único (`MEDSYNC_SESSID`) y banderas `HttpOnly` y `SameSite=Lax` activadas para evitar hackeos de navegador. |
+| **Seguridad de Sesiones** | Inicia sesión y observa las cookies en las herramientas de desarrollador (`F12`). | La cookie de sesión tiene un nombre único (`SISTEMA_CITAS_MEDICAS_SESSID`) y banderas `HttpOnly` y `SameSite=Lax` activadas para evitar hackeos de navegador. |
 | **Escudo contra Clickjacking** | Intenta cargar el sistema dentro de una etiqueta `<iframe>` externa. | El navegador denegará la acción gracias al encabezado de seguridad `X-Frame-Options: DENY`. |
 
 ---
 
 ## ⭐ Conclusión
-El sistema **MedSync** ha sido pulido para ofrecer una experiencia fluida, libre de errores y altamente segura. Las alertas emergentes dinámicas (*Toasts*) mantienen al personal informado sobre el estado de cada acción de forma premium y profesional.
+El sistema **Sistema de Citas Médicas** ha sido pulido para ofrecer una experiencia fluida, libre de errores y altamente segura. Las alertas emergentes dinámicas (*Toasts*) mantienen al personal informado sobre el estado de cada acción de forma premium y profesional.
 
 ¡Disfruta de las pruebas piloto! Si tienes alguna duda o sugerencia, no dudes en reportarla.
 

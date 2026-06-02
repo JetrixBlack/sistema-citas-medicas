@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MedSync - Iniciar Sesión</title>
+    <title>Sistema de Citas Médicas - Iniciar Sesión</title>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/style.css?v=1.2">
     <script>
@@ -15,7 +15,7 @@
 <body class="auth-wrapper">
     <div class="auth-card glass-card">
         <div class="auth-header-logo-container">
-            <h1 class="logo-gradient" style="font-size: 2rem; margin-bottom: 0.15rem; line-height: 1.1;">MedSync</h1>
+            <h1 class="logo-gradient" style="font-size: 2rem; margin-bottom: 0.15rem; line-height: 1.1;">Sistema de Citas Médicas</h1>
             <p style="color: rgba(208, 196, 223, 0.85); font-size: 0.82rem; display: inline-block; vertical-align: middle; margin: 0;">Gestión de Citas Médicas Pro</p>
             <button id="theme-toggle" class="glass-card" style="padding: 0.3rem; border-radius: 50%; width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; border: none; margin-left: 8px; background: rgba(255, 255, 255, 0.08) !important; color: #f5f3ff !important; border: 1px solid rgba(255, 255, 255, 0.15) !important; vertical-align: middle;">
                 <!-- Carga dinámica -->

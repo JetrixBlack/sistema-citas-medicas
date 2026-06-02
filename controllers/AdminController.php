@@ -1,6 +1,6 @@
 <?php
 /**
- * MedSync - Admin Controller
+ * Sistema de Citas Médicas - Admin Controller
  */
 
 class AdminController {

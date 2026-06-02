@@ -1,6 +1,6 @@
 <?php
 /**
- * MedSync - Reception Controller (High Speed Workflow)
+ * Sistema de Citas Médicas - Reception Controller (High Speed Workflow)
  */
 
 class ReceptionController {
